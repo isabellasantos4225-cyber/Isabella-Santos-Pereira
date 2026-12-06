@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix Remix JMW PLACE — Especialista em Produtos Apple",
+  "description": "Loja virtual oficial de apresentação da JMW PLACE. Toda a linha Apple com atendimento personalizado pelo WhatsApp e vendas pelo Mercado Livre.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
